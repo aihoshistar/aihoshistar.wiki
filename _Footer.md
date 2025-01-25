@@ -1,3 +1,4 @@
+```
 import puppeteer, { Browser, Page } from 'puppeteer';
 import { google } from 'googleapis';
 import path from 'path';
@@ -195,3 +196,5 @@ export const getJsonBlogLinks = () => {
         'https://blog.naver.com/boldiary/223652741120',
     ]
 }
+
+```
